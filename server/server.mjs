@@ -8,7 +8,18 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const PORT = Number(process.env.PORT ?? 3000);
-const HOSTNAME = process.env.UPDATES_HOST ?? 'http://10.0.2.2:3000';
+// The app reaches the server at 127.0.0.1:3000 through `adb reverse tcp:3000 tcp:3000`
+// (scripts/scenario-setup.sh sets that up). The emulator's own route to the host, 10.0.2.2,
+// can add most of a second per request, which changes the outcome of the rollback scenario.
+const HOSTNAME = process.env.UPDATES_HOST ?? 'http://127.0.0.1:3000';
+// Delay for manifest responses in ms, to imitate a remote update server. Read on every request
+// from server/manifest-delay-ms (scripts/run-rollback.sh writes it), else MANIFEST_DELAY_MS, else 0.
+const DELAY_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), 'manifest-delay-ms');
+function manifestDelayMs() {
+  const raw = existsSync(DELAY_FILE) ? readFileSync(DELAY_FILE, 'utf8') : process.env.MANIFEST_DELAY_MS;
+  const ms = Number(raw ?? 0);
+  return Number.isFinite(ms) && ms > 0 ? ms : 0;
+}
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), 'updates');
 
 const sha256Base64Url = (buf) => createHash('sha256').update(buf).digest('base64url');
@@ -77,10 +88,12 @@ function sendMultipart(res, name, body) {
   res.end(payload);
 }
 
-const server = createServer((req, res) => {
+const server = createServer(async (req, res) => {
   const url = new URL(req.url, 'http://localhost');
   try {
     if (url.pathname === '/api/manifest') {
+      const delay = manifestDelayMs();
+      if (delay) await new Promise((resolve) => setTimeout(resolve, delay));
       const platform = req.headers['expo-platform'] ?? url.searchParams.get('platform');
       const runtimeVersion = req.headers['expo-runtime-version'] ?? url.searchParams.get('runtime-version');
       const currentId = req.headers['expo-current-update-id'];

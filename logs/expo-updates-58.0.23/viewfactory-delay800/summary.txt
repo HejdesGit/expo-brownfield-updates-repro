@@ -1,0 +1,9 @@
+# expo 58.1.0, expo-updates 58.0.23, expo-brownfield 58.0.20, react-native 0.88.1; variant and server condition: viewfactory-delay800
+# Each run: scripts/run-rollback.sh; after RECOVERED, 'Show alert' tapped via agent-device.
+# activityRecreated = 'Schedule relaunch activity' lines; factoryRestart = 'restarted; hasCurrentActivity=true' lines
+main#1 RECOVERED pid=18003 crash=16:13:45.678 main=16:13:46.488 after=0.810s check=831ms crashToFallback=711ms fallbackAfterDestroy=yes activityRecreated=0 factoryRestart=1 alert=shown
+docs#1 RECOVERED pid=18579 crash=16:14:38.966 main=16:14:39.787 after=0.821s check=812ms crashToFallback=736ms fallbackAfterDestroy=yes activityRecreated=0 factoryRestart=1 alert=shown
+main#2 RECOVERED pid=19173 crash=16:15:28.803 main=16:15:29.741 after=0.938s check=845ms crashToFallback=791ms fallbackAfterDestroy=yes activityRecreated=0 factoryRestart=1 alert=shown
+docs#2 RECOVERED pid=19754 crash=16:16:28.645 main=16:16:29.488 after=0.843s check=822ms crashToFallback=751ms fallbackAfterDestroy=yes activityRecreated=0 factoryRestart=1 alert=shown
+main#3 RECOVERED pid=20351 crash=16:17:20.173 main=16:17:21.037 after=0.864s check=824ms crashToFallback=745ms fallbackAfterDestroy=yes activityRecreated=0 factoryRestart=1 alert=shown
+docs#3 RECOVERED pid=20895 crash=16:18:08.877 main=16:18:09.798 after=0.921s check=889ms crashToFallback=671ms fallbackAfterDestroy=yes activityRecreated=0 factoryRestart=1 alert=shown

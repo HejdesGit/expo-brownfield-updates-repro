@@ -1,0 +1,11 @@
+--- a/packages/expo-updates/android/src/main/java/expo/modules/updates/procedures/RelaunchProcedure.kt	2026-11-27 15:46:21
++++ b/packages/expo-updates/android/src/main/java/expo/modules/updates/procedures/RelaunchProcedure.kt	2026-11-27 15:46:22
+@@ -82,6 +82,8 @@
+         // So the activity must create its surface again, after the new instance exists.
+         withContext(Dispatchers.IO) { reloadTask.waitForCompletion() }
+         withContext(Dispatchers.Main) {
++          val diagActivity = weakActivity?.get()
++          android.util.Log.w("Pr53934Diag", "after reload: activity=$diagActivity isFinishing=${diagActivity?.isFinishing} isDestroyed=${diagActivity?.isDestroyed}")
+           weakActivity?.get()?.takeUnless { it.isFinishing || it.isDestroyed }?.recreate()
+         }
+       }
