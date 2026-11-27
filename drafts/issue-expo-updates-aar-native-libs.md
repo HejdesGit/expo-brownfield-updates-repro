@@ -42,7 +42,7 @@ Repository: https://github.com/HejdesGit/expo-brownfield-updates-repro (see "Bug
 
 ### What happens
 
-The `expo.modules.updates-58.0.22.aar` published to `~/.m2` contains:
+The `expo.modules.updates-58.0.23.aar` published to `~/.m2` contains:
 
 ```
 jni/arm64-v8a/libc++_shared.so
@@ -56,7 +56,7 @@ and the host build fails:
 Execution failed for task ':app:mergeReleaseNativeLibs'.
 > A failure occurred while executing com.android.build.gradle.internal.tasks.MergeNativeLibsTask$MergeNativeLibsTaskWorkAction
    > 2 files found with path 'lib/arm64-v8a/libc++_shared.so' from inputs:
-      - ~/.gradle/caches/9.4.1/transforms/…/transformed/expo.modules.updates-58.0.22/jni/arm64-v8a/libc++_shared.so
+      - ~/.gradle/caches/9.4.1/transforms/…/transformed/expo.modules.updates-58.0.23/jni/arm64-v8a/libc++_shared.so
       - ~/.gradle/caches/9.4.1/transforms/…/transformed/react-android-0.88.1-release/jni/arm64-v8a/libc++_shared.so
 ```
 
@@ -110,7 +110,7 @@ I'm happy to open a PR with this if it looks right.
 
 ### Environment
 
-- expo 58.0.25, expo-updates 58.0.22, expo-brownfield 58.0.20
+- expo 58.1.0, expo-updates 58.0.23, expo-brownfield 58.0.20
 - react-native 0.88.1 (New Architecture), Hermes
 - AGP 9.2.1, Gradle 9.4.1, NDK 27.1.12297006 (default) / 27.0.12077973 (to trigger the failure)
 - macOS 27.2, JDK 21

@@ -1,0 +1,9 @@
+# expo 58.1.0, expo-updates 58.0.23, expo-brownfield 58.0.20, react-native 0.88.1; variant and server condition: pr50943-delay0
+# Each run: scripts/run-rollback.sh; after RECOVERED, 'Show alert' tapped via agent-device.
+# activityRecreated = 'Schedule relaunch activity' lines; factoryRestart = 'restarted; hasCurrentActivity=true' lines
+main#1 BLANK pid=30848 crash=15:48:34.208 check=35ms crashToFallback=10ms fallbackAfterDestroy=no activityRecreated=0 factoryRestart=0 alert=not-tried | Pr50943Diag: restart(): hostWasDestroyed=false activity=null lifecycleState=BEFORE_CREATE
+docs#1 BLANK pid=31378 crash=15:49:25.460 check=193ms crashToFallback=40ms fallbackAfterDestroy=no activityRecreated=0 factoryRestart=0 alert=not-tried | Pr50943Diag: restart(): hostWasDestroyed=false activity=null lifecycleState=BEFORE_CREATE
+main#2 BLANK pid=31954 crash=15:50:17.131 check=59ms crashToFallback=24ms fallbackAfterDestroy=no activityRecreated=0 factoryRestart=0 alert=not-tried | Pr50943Diag: restart(): hostWasDestroyed=false activity=null lifecycleState=BEFORE_CREATE
+docs#2 BLANK pid=32473 crash=15:51:05.131 check=48ms crashToFallback=55ms fallbackAfterDestroy=no activityRecreated=0 factoryRestart=0 alert=not-tried | Pr50943Diag: restart(): hostWasDestroyed=false activity=null lifecycleState=BEFORE_CREATE
+main#3 BLANK pid=994 crash=15:51:52.281 check=26ms crashToFallback=22ms fallbackAfterDestroy=no activityRecreated=0 factoryRestart=0 alert=not-tried | Pr50943Diag: restart(): hostWasDestroyed=false activity=null lifecycleState=BEFORE_CREATE
+docs#3 BLANK pid=2166 crash=15:52:40.110 check=19ms crashToFallback=10ms fallbackAfterDestroy=no activityRecreated=0 factoryRestart=0 alert=not-tried | Pr50943Diag: restart(): hostWasDestroyed=false activity=null lifecycleState=BEFORE_CREATE

@@ -8,6 +8,7 @@ APK="$1"; AD="$2"; SERIAL="${3:-emulator-5554}"; URL="${4:-}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 adb -s "$SERIAL" uninstall dev.repro.host >/dev/null 2>&1 || true
 adb -s "$SERIAL" install "$APK" >/dev/null
+adb -s "$SERIAL" reverse tcp:3000 tcp:3000 >/dev/null   # the app talks to 127.0.0.1:3000
 "$ROOT/server/reset.sh"
 "$ROOT/server/publish.sh" A
 cold_start() { adb -s "$SERIAL" shell am force-stop dev.repro.host; "$AD" open dev.repro.host $URL >/dev/null; }

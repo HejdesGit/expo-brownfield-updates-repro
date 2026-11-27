@@ -1,0 +1,344 @@
+11-27 16:14:38.637 18579 18579 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10292/pid_18579
+11-27 16:14:38.675 18579 18579 I Zygote  : Process 18579 created for dev.repro.host
+11-27 16:14:38.675 18579 18579 I dev.repro.host: Using generational CollectorTypeCMC GC.
+11-27 16:14:38.678 18579 18579 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-27 16:14:38.703 18579 18579 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+11-27 16:14:38.703 18579 18579 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+11-27 16:14:38.707 18579 18579 D nativeloader: Configuring clns-9 for other apk /data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/lib/arm64:/data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/dev.repro.host
+11-27 16:14:38.714 18579 18579 V GraphicsEnvironment: Currently set values for:
+11-27 16:14:38.714 18579 18579 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+11-27 16:14:38.714 18579 18579 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+11-27 16:14:38.714 18579 18579 V GraphicsEnvironment: dev.repro.host is not listed in per-application setting
+11-27 16:14:38.714 18579 18579 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+11-27 16:14:38.714 18579 18579 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+11-27 16:14:38.729 18579 18579 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+11-27 16:14:38.729 18579 18591 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+11-27 16:14:38.771 18579 18591 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+11-27 16:14:38.771 18579 18591 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+11-27 16:14:38.806 18579 18591 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+11-27 16:14:38.813 18579 18591 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+11-27 16:14:38.814 18579 18591 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+11-27 16:14:38.829 18579 18579 W SoLoader: Initializing SoLoader: 0
+11-27 16:14:38.830 18579 18579 W SoLoader: Recording new base apk path: /data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk
+11-27 16:14:38.830 18579 18579 W SoLoader: Previously recorded 0 base apk paths.
+11-27 16:14:38.830 18579 18579 I SoLoader: Preparing SO source: DirectorySoSource[root = /vendor/lib64 flags = 2]
+11-27 16:14:38.830 18579 18579 I SoLoader: Preparing SO source: DirectorySoSource[root = /system/lib64 flags = 2]
+11-27 16:14:38.830 18579 18579 I SoLoader: Preparing SO source: DirectApkSoSource[root = [/data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk!/lib/arm64-v8a]]
+11-27 16:14:38.830 18579 18579 I SoLoader: Preparing SO source: ApplicationSoSource[DirectorySoSource[root = /data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/lib/arm64 flags = 0]]
+11-27 16:14:38.833 18579 18579 I SoLoader: init finish: 4 SO sources prepared
+11-27 16:14:38.833 18579 18579 W SoLoader: SoLoader initialized: 8
+11-27 16:14:38.837 18579 18579 D nativeloader: Load /data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk!/lib/arm64-v8a/libc++_shared.so using class loader ns clns-9 (caller=/data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk): ok
+11-27 16:14:38.837 18579 18579 D nativeloader: Load /data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk!/lib/arm64-v8a/libjsi.so using class loader ns clns-9 (caller=/data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk): ok
+11-27 16:14:38.838 18579 18579 D nativeloader: Load /data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk!/lib/arm64-v8a/libfbjni.so using class loader ns clns-9 (caller=/data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk): ok
+11-27 16:14:38.839 18579 18579 D nativeloader: Load /data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk!/lib/arm64-v8a/libreactnative.so using class loader ns clns-9 (caller=/data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk): ok
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Entering merged library JNI_OnLoad.
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Preparing 13 pre-merged libs (including stub)
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Preparing to register libfabricjni_so.  onload_func: 0x7ca851b4ee9c
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Preparing to register libreact_devsupportjni_so.  onload_func: 0x7ca851c2b2a8
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Preparing to register libreact_featureflagsjni_so.  onload_func: 0x7ca851c455e0
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Preparing to register libreact_newarchdefaults_so.  onload_func: 0x7ca851c8bba0
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Preparing to register libreact_tracingjni_so.  onload_func: 0x7ca851d7a5e8
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Preparing to register libreactnativeblob_so.  onload_func: 0x7ca851d7f87c
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Preparing to register libreactnativejni_so.  onload_func: 0x7ca851d8b910
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Preparing to register libreactnativejni_common_so.  onload_func: 0x7ca851d90148
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Preparing to register librninstance_so.  onload_func: 0x7ca851db569c
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Preparing to register libturbomodulejsijni_so.  onload_func: 0x7ca851e4b3cc
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Preparing to register libuimanagerjni_so.  onload_func: 0x7ca851e51dd8
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: Preparing to register libyoga_so.  onload_func: 0x7ca851e59854
+11-27 16:14:38.839 18579 18579 D jni_lib_merge: About to register 12 actual methods.
+11-27 16:14:38.840 18579 18579 D nativeloader: Load /data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk!/lib/arm64-v8a/libappmodules.so using class loader ns clns-9 (caller=/data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk): ok
+11-27 16:14:38.842 18579 18579 D nativeloader: Load /data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk!/lib/arm64-v8a/libhermesvm.so using class loader ns clns-9 (caller=/data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk): ok
+11-27 16:14:38.843 18579 18579 D nativeloader: Load /data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk!/lib/arm64-v8a/libhermestooling.so using class loader ns clns-9 (caller=/data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk): ok
+11-27 16:14:38.843 18579 18579 D jni_lib_merge: Entering merged library JNI_OnLoad.
+11-27 16:14:38.843 18579 18579 D jni_lib_merge: Preparing 4 pre-merged libs (including stub)
+11-27 16:14:38.843 18579 18579 D jni_lib_merge: Preparing to register libhermes_executor_so.  onload_func: 0x7ca93239bdac
+11-27 16:14:38.843 18579 18579 D jni_lib_merge: Preparing to register libhermesinstancejni_so.  onload_func: 0x7ca9323a3440
+11-27 16:14:38.843 18579 18579 D jni_lib_merge: Preparing to register libjsijniprofiler_so.  onload_func: 0x7ca9323a3ce8
+11-27 16:14:38.843 18579 18579 D jni_lib_merge: About to register 3 actual methods.
+11-27 16:14:38.859 18579 18596 I dev.expo.updates: {"timestamp":1795792478859,"message":"Updates state change: StartStartup, context = {isStartupProcedureRunning=true, isUpdateAvailable=false, isUpdatePending=false, isChecking=false, isDownloading=false, isRestarting=false, restartCount=0, downloadProgress=0.0, sequenceNumber=1}","code":"None","level":"info"}
+11-27 16:14:38.865 18579 18579 D CompatChangeReporter: Compat change id reported: 377864165; UID 10292; state: ENABLED
+11-27 16:14:38.870 18579 18579 W unknown:BridgelessReact: ReactHost{0}.startSurface(surfaceId = 0): Schedule
+11-27 16:14:38.874 18579 18579 W unknown:BridgelessReact: ReactHost{0}.attachSurface(surfaceId = 0)
+11-27 16:14:38.875 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask()
+11-27 16:14:38.875 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Start
+11-27 16:14:38.879 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getJSBundleLoader()
+11-27 16:14:38.892 18579 18596 I dev.expo.updates: {"timestamp":1795792478892,"message":"embeddedAssetFileMap: embeddedAssets count = 1","code":"None","level":"info"}
+11-27 16:14:38.893 18579 18596 I dev.expo.updates: {"timestamp":1795792478893,"message":"Updates state change: Check, context = {isStartupProcedureRunning=true, isUpdateAvailable=false, isUpdatePending=false, isChecking=true, isDownloading=false, isRestarting=false, restartCount=0, downloadProgress=0.0, sequenceNumber=2}","code":"None","level":"info"}
+11-27 16:14:38.893 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Creating BridgelessReactContext
+11-27 16:14:38.893 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Creating ReactInstance
+11-27 16:14:38.895 18579 18579 W unknown:BridgelessReact: ReactHost{0}.onHostResume(activity)
+11-27 16:14:38.895 18579 18579 W unknown:BridgelessReact: ReactHost{0}.ReactContext.onHostResume()
+11-27 16:14:38.904 18579 18579 W HWUI    : Unknown dataspace 0
+11-27 16:14:38.913 18579 18613 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+11-27 16:14:38.925 18579 18604 I ExpoModulesCore: ✅ AppContext was initialized
+11-27 16:14:38.927 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Loading JS Bundle
+11-27 16:14:38.927 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): DevSupportManager.onNewReactContextCreated()
+11-27 16:14:38.927 18579 18604 W unknown:BridgelessReact: ReactHost{0}.startSurface(surfaceId = 0): Execute
+11-27 16:14:38.932 18579 18607 D nativeloader: Load /data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk!/lib/arm64-v8a/libexpo-modules-jsi.so using class loader ns clns-9 (caller=/data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk): ok
+11-27 16:14:38.933 18579 18607 D nativeloader: Load /data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk!/lib/arm64-v8a/libexpo-modules-core.so using class loader ns clns-9 (caller=/data/app/~~-TPjRqmiIkhG83533ZQd9Q==/dev.repro.host-bRRqmr-UYqK0pXUooES_WA==/base.apk): ok
+11-27 16:14:38.933 18579 18607 W BridgelessReactContext: [WARNING] Bridgeless doesn't support CatalystInstance. Accessing an API that's not part of the new architecture is not encouraged usage.
+11-27 16:14:38.940 18579 18607 I ExpoModulesCore: ✅ JSI interop was installed
+11-27 16:14:38.941 18579 18607 I ExpoModulesCore: ✅ Constants were exported
+11-27 16:14:38.942 18579 18579 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@b7c571e
+11-27 16:14:38.942 18579 18579 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.activity.OnBackPressedDispatcher$Api34Impl$createOnBackAnimationCallback$1@33fddcc
+11-27 16:14:38.942 18579 18579 D VRI[DocsExampleActivity]: WindowInsets changed: 1440x3120 statusBars:[0,145,0,0] navigationBars:[0,0,0,84] mandatorySystemGestures:[0,187,0,112] 
+11-27 16:14:38.942 18579 18607 I dev.expo.updates: {"timestamp":1795792478942,"message":"UpdatesModule: getConstants called","code":"None","level":"info"}
+11-27 16:14:38.944 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class expo.modules.kotlin.views.GroupViewManagerWrapper
+11-27 16:14:38.944 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.uimanager.LayoutShadowNode
+11-27 16:14:38.947 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.safeareaview.ReactSafeAreaViewManager
+11-27 16:14:38.947 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.modal.ReactModalHostManager
+11-27 16:14:38.948 18579 18579 I Surface : Creating surface for consumer unnamed-18579-0 with slotExpansion=1 for 64 slots
+11-27 16:14:38.948 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.progressbar.ReactProgressBarViewManager
+11-27 16:14:38.948 18579 18579 I Surface : Creating surface for consumer VRI[DocsExampleActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+11-27 16:14:38.948 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.scroll.ReactHorizontalScrollViewManager
+11-27 16:14:38.952 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.image.ReactImageManager
+11-27 16:14:38.958 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.ReactTextViewManager
+11-27 16:14:38.960 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.scroll.ReactHorizontalScrollContainerViewManager
+11-27 16:14:38.961 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.unimplementedview.ReactUnimplementedViewManager
+11-27 16:14:38.961 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.scroll.ReactScrollViewManager
+11-27 16:14:38.961 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.view.ReactViewManager
+11-27 16:14:38.962 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.drawer.ReactDrawerLayoutManager
+11-27 16:14:38.963 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.switchview.ReactSwitchManager
+11-27 16:14:38.963 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.swiperefresh.SwipeRefreshLayoutManager
+11-27 16:14:38.964 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.textinput.ReactTextInputManager
+11-27 16:14:38.964 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.SelectableTextViewManager
+11-27 16:14:38.965 18579 18607 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.virtual.view.ReactVirtualViewManager
+11-27 16:14:38.966 18579 18607 E ReactNativeJS: [runtime not ready]: Error: Intentional module-scope error in a broken update
+11-27 16:14:38.970 18579 18607 W unknown:BridgelessReact: ReactHost{0}.handleHostException(message = "[runtime not ready]: Error: Intentional module-scope error in a broken update, stack:
+11-27 16:14:38.970 18579 18607 W unknown:BridgelessReact: anonymous@3429:19
+11-27 16:14:38.970 18579 18607 W unknown:BridgelessReact: loadModuleImplementation@210:15
+11-27 16:14:38.970 18579 18607 W unknown:BridgelessReact: guardedLoadModule@131:46
+11-27 16:14:38.970 18579 18607 W unknown:BridgelessReact: metroRequire@69:91
+11-27 16:14:38.970 18579 18607 W unknown:BridgelessReact: global@60702:3
+11-27 16:14:38.970 18579 18607 W unknown:BridgelessReact: ")
+11-27 16:14:38.970 18579 18607 E dev.expo.updates: {"timestamp":1795792478970,"message":"ErrorRecovery: exception encountered: [runtime not ready]: Error: Intentional module-scope error in a broken update, stack:\nanonymous@3429:19\nloadModuleImplementation@210:15\nguardedLoadModule@131:46\nmetroRequire@69:91\nglobal@60702:3\n","code":"Unknown","level":"error","stacktrace":["com.facebook.react.modules.core.ExceptionsManagerModule.reportException(ExceptionsManagerModule.kt:52)","com.facebook.react.runtime.ReactInstance$ReactJsExceptionHandlerImpl.reportJsException(ReactInstance.kt:297)","com.facebook.jni.NativeRunnable.run(Native Method)","android.os.Handler.handleCallback(Handler.java:1095)","android.os.Handler.dispatchMessageImpl(Handler.java:135)","android.os.Handler.dispatchMessage(Handler.java:125)","com.facebook.react.bridge.queue.MessageQueueThreadHandler.dispatchMessage(MessageQueueThreadHandler.kt:21)","android.os.Looper.loopOnce(Looper.java:296)","android.os.Looper.loop(Looper.java:397)","com.facebook.react.bridge.queue.MessageQueueThreadImpl$Companion.startNewBackgroundThread$lambda$0(MessageQueueThreadImpl.kt:151)","com.facebook.react.bridge.queue.MessageQueueThreadImpl$Companion$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)","java.lang.Thread.run(Thread.java:1572)"]}
+11-27 16:14:38.971 18579 18601 I dev.expo.updates: {"timestamp":1795792478971,"message":"UpdatesErrorRecovery: attempting to fetch a new update, waiting","code":"None","level":"info"}
+11-27 16:14:38.971 18579 18607 I ReactNativeJS: Running "main"
+11-27 16:14:38.971 18579 18607 E ReactNativeJS: [runtime not ready]: Invariant Violation: "main" has not been registered. This can happen if:
+11-27 16:14:38.971 18579 18607 E ReactNativeJS: * Metro (the local dev server) is run from the wrong folder. Check if Metro is running, stop it and restart it in the current project.
+11-27 16:14:38.971 18579 18607 E ReactNativeJS: * A module failed to load due to an error and `AppRegistry.registerComponent` wasn't called.
+11-27 16:14:38.972 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateDestroyTask()
+11-27 16:14:38.972 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateDestroyTask(): Resetting createReactInstance task ref
+11-27 16:14:38.997 18579 18579 W unknown:BridgelessReact: ReactHost{0}.ReactContext.onHostResume()
+11-27 16:14:38.997 18579 18579 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Executing ReactInstanceEventListeners
+11-27 16:14:38.997 18579 18579 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.uimanager.RootViewManager
+11-27 16:14:38.999 18579 18579 W unknown:BridgelessReact: ReactHost{0}.getOrCreateDestroyTask(): Starting React Native destruction
+11-27 16:14:38.999 18579 18579 W unknown:BridgelessReact: ReactHost{0}.getOrCreateDestroyTask(): Move ReactHost to onHostDestroy()
+11-27 16:14:38.999 18579 18579 W unknown:BridgelessReact: ReactHost{0}.ReactContext.onHostPause()
+11-27 16:14:38.999 18579 18579 W unknown:BridgelessReact: ReactHost{0}.ReactContext.onHostDestroy()
+11-27 16:14:39.010 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateDestroyTask(): Stopping all React Native surfaces
+11-27 16:14:39.011 18579 18604 E unknown:SurfaceMountingManager: Stopping surface [1]
+11-27 16:14:39.012 18579 18579 E unknown:SurfaceMountingManager: Surface [1] was stopped on SurfaceMountingManager.
+11-27 16:14:39.012 18579 18579 W unknown:BridgelessReact: ReactHost{0}.getOrCreateDestroyTask(): Destroying MemoryPressureRouter
+11-27 16:14:39.012 18579 18579 W unknown:BridgelessReact: ReactHost{0}.getOrCreateDestroyTask(): Resetting ReactContext ref
+11-27 16:14:39.012 18579 18579 W unknown:BridgelessReact: ReactHost{0}.getOrCreateDestroyTask(): Destroying ReactContext
+11-27 16:14:39.012 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateDestroyTask(): Resetting ReactInstance ptr
+11-27 16:14:39.012 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateDestroyTask(): Destroying ReactInstance
+11-27 16:14:39.014 18579 18604 I ExpoModulesCore: ✅ ModuleRegistry was destroyed
+11-27 16:14:39.014 18579 18604 I ExpoModulesCore: ✅ AppContext was destroyed
+11-27 16:14:39.014 18579 18604 I ExpoModulesCore: ✅ KotlinInteropModuleRegistry was destroyed
+11-27 16:14:39.014 18579 18604 E unknown:ReactNative: Tried to remove non-existent frame callback
+11-27 16:14:39.015 18579 18620 W unknown:ReactNative: Tried to enqueue runnable on already finished thread: 'v_native... dropping Runnable.
+11-27 16:14:39.015 18579 18620 W unknown:ReactNative: Tried to enqueue runnable on already finished thread: 'v_native... dropping Runnable.
+11-27 16:14:39.015 18579 18620 W unknown:ReactNative: Tried to enqueue runnable on already finished thread: 'v_native... dropping Runnable.
+11-27 16:14:39.015 18579 18620 W unknown:ReactNative: Tried to enqueue runnable on already finished thread: 'v_native... dropping Runnable.
+11-27 16:14:39.015 18579 18620 W unknown:ReactNative: Tried to enqueue runnable on already finished thread: 'v_native... dropping Runnable.
+11-27 16:14:39.015 18579 18620 W unknown:ReactNative: Tried to enqueue runnable on already finished thread: 'v_native... dropping Runnable.
+11-27 16:14:39.026 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateDestroyTask(): Resetting start/destroy task ref
+11-27 16:14:39.055 18579 18579 D InsetsController: hide(ime())
+11-27 16:14:39.055 18579 18579 I ImeTracker: dev.repro.host:72c3c967: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-27 16:14:39.411 18579 18641 I HWUI    : Using FreeType backend (prop=Auto)
+11-27 16:14:39.705 18579 18596 I dev.expo.updates: {"timestamp":1795792479705,"message":"Updates state change: CheckCompleteUnavailable, context = {isStartupProcedureRunning=true, isUpdateAvailable=false, isUpdatePending=false, isChecking=false, isDownloading=false, isRestarting=false, restartCount=0, downloadProgress=0.0, sequenceNumber=3, lastCheckForUpdateTime=Fri Nov 27 16:14:39 GMT+01:00 2026}","code":"None","level":"info"}
+11-27 16:14:39.706 18579 18596 I dev.expo.updates: {"timestamp":1795792479706,"message":"embeddedAssetFileMap: embeddedAssets count = 1","code":"None","level":"info"}
+11-27 16:14:39.706 18579 18596 I dev.expo.updates: {"timestamp":1795792479706,"message":"UpdatesController onBackgroundUpdateFinished: No update available","code":"NoUpdatesAvailable","level":"info"}
+11-27 16:14:39.706 18579 18596 I dev.expo.updates: {"timestamp":1795792479706,"message":"ErrorRecovery: remote load status changed: IDLE","code":"None","level":"info"}
+11-27 16:14:39.706 18579 18601 I dev.expo.updates: {"timestamp":1795792479706,"message":"UpdatesErrorRecovery: falling back to older update","code":"None","level":"info"}
+11-27 16:14:39.707 18579 18596 I dev.expo.updates: {"timestamp":1795792479707,"message":"Updates state change: EndStartup, context = {isStartupProcedureRunning=false, isUpdateAvailable=false, isUpdatePending=false, isChecking=false, isDownloading=false, isRestarting=false, restartCount=0, downloadProgress=0.0, sequenceNumber=4, lastCheckForUpdateTime=Fri Nov 27 16:14:39 GMT+01:00 2026}","code":"None","level":"info"}
+11-27 16:14:39.707 18579 18596 I dev.expo.updates: {"timestamp":1795792479707,"message":"Updates state change: Restart, context = {isStartupProcedureRunning=false, isUpdateAvailable=false, isUpdatePending=false, isChecking=false, isDownloading=false, isRestarting=true, restartCount=0, downloadProgress=0.0, sequenceNumber=5, lastCheckForUpdateTime=Fri Nov 27 16:14:39 GMT+01:00 2026}","code":"None","level":"info"}
+11-27 16:14:39.707 18579 18596 I dev.expo.updates: {"timestamp":1795792479707,"message":"embeddedAssetFileMap: embeddedAssets count = 1","code":"None","level":"info"}
+11-27 16:14:39.709 18579 18596 I dev.expo.updates: {"timestamp":1795792479709,"message":"Updates state change: reset, context = {isStartupProcedureRunning=false, isUpdateAvailable=false, isUpdatePending=false, isChecking=false, isDownloading=false, isRestarting=false, restartCount=1, downloadProgress=0.0, sequenceNumber=6}","code":"None","level":"info"}
+11-27 16:14:39.711 18579 18579 W unknown:BridgelessReact: ReactHost{0}.onHostResume(activity)
+11-27 16:14:39.712 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReloadTask()
+11-27 16:14:39.712 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReloadTask(): Resetting createReactInstance task ref
+11-27 16:14:39.719 18579 18579 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReloadTask(): Starting React Native reload
+11-27 16:14:39.719 18579 18579 W unknown:BridgelessReact: ReactHost{0}.raiseSoftException(getOrCreateReloadTask()): Reload: ReactInstance task returned null. Stage: 1: Starting reload. Reload reason: Restart from RelaunchProcedure
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: Unhandled SoftException
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: com.facebook.react.bridge.ReactNoCrashSoftException: raiseSoftException(getOrCreateReloadTask()): Reload: ReactInstance task returned null. Stage: 1: Starting reload. Reload reason: Restart from RelaunchProcedure
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException(ReactHostImpl.kt:906)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException$default(ReactHostImpl.kt:897)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.createReactInstanceUnwrapper$lambda$50(ReactHostImpl.kt:1279)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl$$ExternalSyntheticLambda37.invoke(D8$$SyntheticClass:0)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.getOrCreateReloadTask$lambda$52(ReactHostImpl.kt:1321)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl$$ExternalSyntheticLambda6.then(D8$$SyntheticClass:0)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion.completeAfterTask$lambda$5(Task.kt:393)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at android.os.Handler.handleCallback(Handler.java:1095)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at android.os.Looper.loopOnce(Looper.java:296)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at android.os.Looper.loop(Looper.java:397)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at java.lang.reflect.Method.invoke(Native Method)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+11-27 16:14:39.719 18579 18579 W unknown:BridgelessReact: ReactHost{0}.raiseSoftException(getOrCreateReloadTask()): ReactContext is null. Reload reason: Restart from RelaunchProcedure
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: Unhandled SoftException
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: com.facebook.react.bridge.ReactNoCrashSoftException: raiseSoftException(getOrCreateReloadTask()): ReactContext is null. Reload reason: Restart from RelaunchProcedure
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException(ReactHostImpl.kt:906)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException$default(ReactHostImpl.kt:897)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.getOrCreateReloadTask$lambda$52(ReactHostImpl.kt:1327)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl$$ExternalSyntheticLambda6.then(D8$$SyntheticClass:0)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion.completeAfterTask$lambda$5(Task.kt:393)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at android.os.Handler.handleCallback(Handler.java:1095)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at android.os.Looper.loopOnce(Looper.java:296)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at android.os.Looper.loop(Looper.java:397)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at java.lang.reflect.Method.invoke(Native Method)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+11-27 16:14:39.719 18579 18579 E unknown:ReactHost: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+11-27 16:14:39.720 18579 18604 W unknown:BridgelessReact: ReactHost{0}.raiseSoftException(getOrCreateReloadTask()): Reload: ReactInstance task returned null. Stage: 2: Surface shutdown. Reload reason: Restart from RelaunchProcedure
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: Unhandled SoftException
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: com.facebook.react.bridge.ReactNoCrashSoftException: raiseSoftException(getOrCreateReloadTask()): Reload: ReactInstance task returned null. Stage: 2: Surface shutdown. Reload reason: Restart from RelaunchProcedure
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException(ReactHostImpl.kt:906)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException$default(ReactHostImpl.kt:897)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.createReactInstanceUnwrapper$lambda$50(ReactHostImpl.kt:1279)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl$$ExternalSyntheticLambda37.invoke(D8$$SyntheticClass:0)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.getOrCreateReloadTask$lambda$53(ReactHostImpl.kt:1343)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl$$ExternalSyntheticLambda7.then(D8$$SyntheticClass:0)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion.completeAfterTask$lambda$5(Task.kt:393)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at java.lang.Thread.run(Thread.java:1572)
+11-27 16:14:39.720 18579 18604 W unknown:BridgelessReact: ReactHost{0}.raiseSoftException(getOrCreateReloadTask()): Skipping surface shutdown: ReactInstance null
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: Unhandled SoftException
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: com.facebook.react.bridge.ReactNoCrashSoftException: raiseSoftException(getOrCreateReloadTask()): Skipping surface shutdown: ReactInstance null
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException(ReactHostImpl.kt:906)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException$default(ReactHostImpl.kt:897)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.getOrCreateReloadTask$lambda$53(ReactHostImpl.kt:1345)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl$$ExternalSyntheticLambda7.then(D8$$SyntheticClass:0)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion.completeAfterTask$lambda$5(Task.kt:393)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+11-27 16:14:39.720 18579 18604 E unknown:ReactHost: 	at java.lang.Thread.run(Thread.java:1572)
+11-27 16:14:39.739 18579 18579 W unknown:BridgelessReact: ReactHost{0}.raiseSoftException(getOrCreateReloadTask()): Reload: ReactInstance task returned null. Stage: 3: Destroying ReactContext. Reload reason: Restart from RelaunchProcedure
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: Unhandled SoftException
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: com.facebook.react.bridge.ReactNoCrashSoftException: raiseSoftException(getOrCreateReloadTask()): Reload: ReactInstance task returned null. Stage: 3: Destroying ReactContext. Reload reason: Restart from RelaunchProcedure
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException(ReactHostImpl.kt:906)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException$default(ReactHostImpl.kt:897)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.createReactInstanceUnwrapper$lambda$50(ReactHostImpl.kt:1279)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl$$ExternalSyntheticLambda37.invoke(D8$$SyntheticClass:0)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.getOrCreateReloadTask$lambda$55(ReactHostImpl.kt:1355)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl$$ExternalSyntheticLambda8.then(D8$$SyntheticClass:0)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion.completeAfterTask$lambda$5(Task.kt:393)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at android.os.Handler.handleCallback(Handler.java:1095)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at android.os.Looper.loopOnce(Looper.java:296)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at android.os.Looper.loop(Looper.java:397)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at java.lang.reflect.Method.invoke(Native Method)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+11-27 16:14:39.739 18579 18579 E unknown:ReactHost: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+11-27 16:14:39.739 18579 18579 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReloadTask(): Removing memory pressure listener
+11-27 16:14:39.740 18579 18604 W unknown:BridgelessReact: ReactHost{0}.raiseSoftException(getOrCreateReloadTask()): Reload: ReactInstance task returned null. Stage: 4: Destroying ReactInstance. Reload reason: Restart from RelaunchProcedure
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: Unhandled SoftException
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: com.facebook.react.bridge.ReactNoCrashSoftException: raiseSoftException(getOrCreateReloadTask()): Reload: ReactInstance task returned null. Stage: 4: Destroying ReactInstance. Reload reason: Restart from RelaunchProcedure
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException(ReactHostImpl.kt:906)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException$default(ReactHostImpl.kt:897)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.createReactInstanceUnwrapper$lambda$50(ReactHostImpl.kt:1279)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl$$ExternalSyntheticLambda37.invoke(D8$$SyntheticClass:0)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.getOrCreateReloadTask$lambda$56(ReactHostImpl.kt:1387)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl$$ExternalSyntheticLambda9.then(D8$$SyntheticClass:0)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion.completeAfterTask$lambda$5(Task.kt:393)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at java.lang.Thread.run(Thread.java:1572)
+11-27 16:14:39.742 18579 18604 W unknown:BridgelessReact: ReactHost{0}.raiseSoftException(getOrCreateReloadTask()): Skipping ReactInstance.destroy(): ReactInstance null
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: Unhandled SoftException
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: com.facebook.react.bridge.ReactNoCrashSoftException: raiseSoftException(getOrCreateReloadTask()): Skipping ReactInstance.destroy(): ReactInstance null
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException(ReactHostImpl.kt:906)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.raiseSoftException$default(ReactHostImpl.kt:897)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl.getOrCreateReloadTask$lambda$56(ReactHostImpl.kt:1389)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.ReactHostImpl$$ExternalSyntheticLambda9.then(D8$$SyntheticClass:0)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion.completeAfterTask$lambda$5(Task.kt:393)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at com.facebook.react.runtime.internal.bolts.Task$Companion$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+11-27 16:14:39.742 18579 18604 E unknown:ReactHost: 	at java.lang.Thread.run(Thread.java:1572)
+11-27 16:14:39.742 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReloadTask(): Resetting start task ref
+11-27 16:14:39.742 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask()
+11-27 16:14:39.742 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Start
+11-27 16:14:39.742 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getJSBundleLoader()
+11-27 16:14:39.743 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Creating BridgelessReactContext
+11-27 16:14:39.744 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Creating ReactInstance
+11-27 16:14:39.749 18579 18582 I dev.repro.host: Method exceeds compiler instruction limit: 17938 in expo.modules.kotlin.modules.ModuleDefinitionData expo.modules.filesystem.FileSystemModule.definition()
+11-27 16:14:39.750 18579 18604 I ExpoModulesCore: ✅ AppContext was initialized
+11-27 16:14:39.753 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Loading JS Bundle
+11-27 16:14:39.753 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): DevSupportManager.onNewReactContextCreated()
+11-27 16:14:39.753 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReloadTask(): Restarting previously running React Native Surfaces
+11-27 16:14:39.753 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReloadTask(): Resetting reload task ref
+11-27 16:14:39.757 18579 18579 W unknown:BridgelessReact: ReactHost{0}.ReactContext.onHostResume()
+11-27 16:14:39.759 18579 18649 W BridgelessReactContext: [WARNING] Bridgeless doesn't support CatalystInstance. Accessing an API that's not part of the new architecture is not encouraged usage.
+11-27 16:14:39.760 18579 18649 I ExpoModulesCore: ✅ JSI interop was installed
+11-27 16:14:39.760 18579 18649 I ExpoModulesCore: ✅ Constants were exported
+11-27 16:14:39.761 18579 18649 I dev.expo.updates: {"timestamp":1795792479761,"message":"UpdatesModule: getConstants called","code":"None","level":"info"}
+11-27 16:14:39.761 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class expo.modules.kotlin.views.GroupViewManagerWrapper
+11-27 16:14:39.762 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.uimanager.LayoutShadowNode
+11-27 16:14:39.763 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.safeareaview.ReactSafeAreaViewManager
+11-27 16:14:39.763 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.modal.ReactModalHostManager
+11-27 16:14:39.764 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.progressbar.ReactProgressBarViewManager
+11-27 16:14:39.764 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.scroll.ReactHorizontalScrollViewManager
+11-27 16:14:39.766 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.image.ReactImageManager
+11-27 16:14:39.767 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.ReactTextViewManager
+11-27 16:14:39.767 18579 18579 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask(): Executing ReactInstanceEventListeners
+11-27 16:14:39.767 18579 18579 W BrownfieldSurface: React instance recreated after teardown; restarting surface main
+11-27 16:14:39.767 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.scroll.ReactHorizontalScrollContainerViewManager
+11-27 16:14:39.767 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.unimplementedview.ReactUnimplementedViewManager
+11-27 16:14:39.767 18579 18654 W unknown:BridgelessReact: ReactHost{0}.stopSurface(surfaceId = 1): Schedule
+11-27 16:14:39.767 18579 18654 W unknown:BridgelessReact: ReactHost{0}.detachSurface(surfaceId = 1)
+11-27 16:14:39.769 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.scroll.ReactScrollViewManager
+11-27 16:14:39.769 18579 18604 W unknown:BridgelessReact: ReactHost{0}.stopSurface(surfaceId = 1): Execute
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: Unhandled SoftException
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: java.lang.IllegalStateException: Trying to stop surface that hasn't started yet
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.fabric.FabricUIManager.stopSurface(FabricUIManager.java:413)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.ReactInstance.stopSurface(ReactInstance.kt:414)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.ReactHostImpl.stopSurface$lambda$4(ReactHostImpl.kt:226)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.ReactHostImpl$$ExternalSyntheticLambda13.invoke(D8$$SyntheticClass:0)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.ReactHostImpl.callWithExistingReactInstance$lambda$32(ReactHostImpl.kt:928)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.ReactHostImpl$$ExternalSyntheticLambda30.then(D8$$SyntheticClass:0)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.internal.bolts.Task$Companion.completeImmediately$lambda$3(Task.kt:359)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.internal.bolts.Task$Companion$$ExternalSyntheticLambda3.run(D8$$SyntheticClass:0)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.internal.bolts.Executors$ImmediateExecutor.execute(Executors.kt:41)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.internal.bolts.Task$Companion.completeImmediately(Task.kt:357)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.internal.bolts.Task$Companion.access$completeImmediately(Task.kt:253)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.internal.bolts.Task.continueWith(Task.kt:134)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.internal.bolts.Task.continueWith$default(Task.kt:118)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.internal.bolts.Task.onSuccess$lambda$12(Task.kt:176)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.internal.bolts.Task$$ExternalSyntheticLambda2.then(D8$$SyntheticClass:0)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.internal.bolts.Task$Companion.completeAfterTask$lambda$5(Task.kt:393)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at com.facebook.react.runtime.internal.bolts.Task$Companion$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+11-27 16:14:39.769 18579 18604 E unknown:FabricUIManager: 	at java.lang.Thread.run(Thread.java:1572)
+11-27 16:14:39.769 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.view.ReactViewManager
+11-27 16:14:39.769 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.drawer.ReactDrawerLayoutManager
+11-27 16:14:39.770 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.switchview.ReactSwitchManager
+11-27 16:14:39.770 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.swiperefresh.SwipeRefreshLayoutManager
+11-27 16:14:39.770 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.textinput.ReactTextInputManager
+11-27 16:14:39.771 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.text.SelectableTextViewManager
+11-27 16:14:39.771 18579 18649 W unknown:ViewManagerPropertyUpdater: Could not find generated setter for class com.facebook.react.views.virtual.view.ReactVirtualViewManager
+11-27 16:14:39.786 18579 18579 W unknown:BridgelessReact: ReactHost{0}.onHostResume(activity)
+11-27 16:14:39.786 18579 18579 W unknown:BridgelessReact: ReactHost{0}.startSurface(surfaceId = 1): Schedule
+11-27 16:14:39.786 18579 18579 W unknown:BridgelessReact: ReactHost{0}.attachSurface(surfaceId = 1)
+11-27 16:14:39.786 18579 18579 W BrownfieldSurface: Surface main restarted; hasCurrentActivity=true
+11-27 16:14:39.786 18579 18604 W unknown:BridgelessReact: ReactHost{0}.getOrCreateReactInstanceTask()
+11-27 16:14:39.786 18579 18604 W unknown:BridgelessReact: ReactHost{0}.startSurface(surfaceId = 1): Execute
+11-27 16:14:39.787 18579 18649 I ReactNativeJS: Running "main"
+11-27 16:14:44.036 18579 18665 D ProfileInstaller: Installing profile for dev.repro.host

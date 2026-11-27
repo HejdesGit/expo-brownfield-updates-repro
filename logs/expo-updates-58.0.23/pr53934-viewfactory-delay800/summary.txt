@@ -1,0 +1,6 @@
+# expo 58.1.0, expo-updates 58.0.23; PR_53934=1 PR_53934_DIAG=1 VIEWFACTORY_FIX=1 in one build; condition: pr53934-viewfactory-delay800
+# activityRecreated = 'Schedule relaunch activity' lines; factoryRestart = 'restarted; hasCurrentActivity=true' lines
+main#1 RECOVERED pid=27729 crash=16:31:00.981 main=16:31:01.908 after=0.927s check=917ms crashToFallback=809ms fallbackAfterDestroy=yes activityRecreated=1 factoryRestart=0 alert=shown | Pr53934Diag: after reload: activity=MainActivity isFinishing=false isDestroyed=false
+docs#1 RECOVERED pid=28300 crash=16:32:03.307 main=16:32:04.163 after=0.856s check=826ms crashToFallback=741ms fallbackAfterDestroy=yes activityRecreated=1 factoryRestart=0 alert=shown | Pr53934Diag: after reload: activity=DocsExampleActivity isFinishing=false isDestroyed=false
+main#2 RECOVERED pid=28903 crash=16:32:52.332 main=16:32:53.161 after=0.829s check=831ms crashToFallback=762ms fallbackAfterDestroy=yes activityRecreated=1 factoryRestart=0 alert=shown | Pr53934Diag: after reload: activity=MainActivity isFinishing=false isDestroyed=false
+docs#2 RECOVERED pid=29457 crash=16:33:41.326 main=16:33:42.148 after=0.822s check=838ms crashToFallback=714ms fallbackAfterDestroy=yes activityRecreated=1 factoryRestart=0 alert=shown | Pr53934Diag: after reload: activity=DocsExampleActivity isFinishing=false isDestroyed=false
