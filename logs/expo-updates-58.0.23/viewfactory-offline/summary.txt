@@ -1,0 +1,5 @@
+# expo 58.1.0, expo-updates 58.0.23, expo-brownfield 58.0.20, react-native 0.88.1; variant and server condition: viewfactory-offline
+# Each run: scripts/run-rollback.sh; after RECOVERED, 'Show alert' tapped via agent-device.
+# activityRecreated = 'Schedule relaunch activity' lines; factoryRestart = 'restarted; hasCurrentActivity=true' lines
+main#1 RECOVERED pid=25979 crash=16:25:28.105 main=16:25:29.360 after=1.255s check=? crashToFallback=14ms fallbackAfterDestroy=no activityRecreated=0 factoryRestart=1 alert=shown
+docs#1 RECOVERED pid=26544 crash=16:26:23.012 main=16:26:23.507 after=0.495s check=? crashToFallback=109ms fallbackAfterDestroy=no activityRecreated=0 factoryRestart=1 alert=shown

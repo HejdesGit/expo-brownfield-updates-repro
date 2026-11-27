@@ -1,0 +1,7 @@
+# expo 58.1.0, expo-updates 58.0.23, expo-brownfield 58.0.20, react-native 0.88.1; variant and server condition: pr53934-offline
+# Each run: scripts/run-rollback.sh; after RECOVERED, 'Show alert' tapped via agent-device.
+# activityRecreated = 'Schedule relaunch activity' lines; factoryRestart = 'restarted; hasCurrentActivity=true' lines
+main#1 BLANK pid=23760 crash=16:22:13.879 check=? crashToFallback=3ms fallbackAfterDestroy=no activityRecreated=0 factoryRestart=0 alert=not-tried | Pr53934Diag: after reload: activity=null isFinishing=null isDestroyed=null
+docs#1 BLANK pid=24287 crash=16:23:00.782 check=? crashToFallback=4ms fallbackAfterDestroy=no activityRecreated=0 factoryRestart=0 alert=not-tried | Pr53934Diag: after reload: activity=null isFinishing=null isDestroyed=null
+main#2 BLANK pid=24857 crash=16:23:47.533 check=? crashToFallback=6ms fallbackAfterDestroy=no activityRecreated=0 factoryRestart=0 alert=not-tried | Pr53934Diag: after reload: activity=null isFinishing=null isDestroyed=null
+docs#2 BLANK pid=25385 crash=16:24:37.249 check=? crashToFallback=19ms fallbackAfterDestroy=no activityRecreated=0 factoryRestart=0 alert=not-tried | Pr53934Diag: after reload: activity=null isFinishing=null isDestroyed=null

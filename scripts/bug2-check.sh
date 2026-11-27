@@ -3,7 +3,8 @@
 # expo-updates AAR and builds the host app against it. Writes logs/bug2-*.txt.
 set -uo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-AAR="$HOME/.m2/repository/host/exp/exponent/expo.modules.updates/58.0.22/expo.modules.updates-58.0.22.aar"
+V="$(node -p "require('$ROOT/rn/node_modules/expo-updates/package.json').version")"
+AAR="$HOME/.m2/repository/host/exp/exponent/expo.modules.updates/$V/expo.modules.updates-$V.aar"
 SUMMARY="$ROOT/logs/bug2-summary.txt"
 : > "$SUMMARY"
 run() { # $1 = name, rest = env assignments

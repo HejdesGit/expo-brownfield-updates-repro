@@ -8,7 +8,7 @@
     "userInterfaceStyle": "light",
     "runtimeVersion": "1",
     "updates": {
-      "url": "http://10.0.2.2:3000/api/manifest",
+      "url": "http://127.0.0.1:3000/api/manifest",
       "enabled": true,
       "checkAutomatically": "ON_LOAD",
       "fallbackToCacheTimeout": 0

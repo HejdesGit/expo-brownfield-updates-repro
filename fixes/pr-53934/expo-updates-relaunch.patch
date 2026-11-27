@@ -1,0 +1,98 @@
+diff --git a/packages/expo-updates/android/src/main/java/expo/modules/updates/EnabledUpdatesController.kt b/packages/expo-updates/android/src/main/java/expo/modules/updates/EnabledUpdatesController.kt
+index 319dd989505773..bc3295d9ea0bb5 100644
+--- a/packages/expo-updates/android/src/main/java/expo/modules/updates/EnabledUpdatesController.kt
++++ b/packages/expo-updates/android/src/main/java/expo/modules/updates/EnabledUpdatesController.kt
+@@ -130,7 +130,8 @@ class EnabledUpdatesController(
+       }
+ 
+       override fun onRequestRelaunch(shouldRunReaper: Boolean, callback: LauncherCallback) {
+-        relaunchReactApplication(shouldRunReaper, callback)
++        // Only error recovery calls this, after a fatal error destroyed the React host.
++        relaunchReactApplication(shouldRunReaper, callback, recreateActivityAfterRestart = true)
+       }
+     },
+     controllerScope
+@@ -187,7 +188,11 @@ class EnabledUpdatesController(
+     stateMachine.queueExecution(startupProcedure)
+   }
+ 
+-  private fun relaunchReactApplication(shouldRunReaper: Boolean, callback: LauncherCallback) {
++  private fun relaunchReactApplication(
++    shouldRunReaper: Boolean,
++    callback: LauncherCallback,
++    recreateActivityAfterRestart: Boolean = false
++  ) {
+     val procedure = RelaunchProcedure(
+       context,
+       weakActivity,
+@@ -202,7 +207,8 @@ class EnabledUpdatesController(
+       shouldRunReaper = shouldRunReaper,
+       reloadScreenManager = reloadScreenManager,
+       callback,
+-      controllerScope
++      controllerScope,
++      recreateActivityAfterRestart = recreateActivityAfterRestart
+     )
+     stateMachine.queueExecution(procedure)
+   }
+diff --git a/packages/expo-updates/android/src/main/java/expo/modules/updates/procedures/RelaunchProcedure.kt b/packages/expo-updates/android/src/main/java/expo/modules/updates/procedures/RelaunchProcedure.kt
+index 381d8e81e71366..21bc00730917e1 100644
+--- a/packages/expo-updates/android/src/main/java/expo/modules/updates/procedures/RelaunchProcedure.kt
++++ b/packages/expo-updates/android/src/main/java/expo/modules/updates/procedures/RelaunchProcedure.kt
+@@ -35,7 +35,8 @@ class RelaunchProcedure(
+   private val shouldRunReaper: Boolean,
+   private val reloadScreenManager: ReloadScreenManager?,
+   private val callback: Launcher.LauncherCallback,
+-  private val procedureScope: CoroutineScope = CoroutineScope(Dispatchers.IO)
++  private val procedureScope: CoroutineScope = CoroutineScope(Dispatchers.IO),
++  private val recreateActivityAfterRestart: Boolean = false
+ ) : StateMachineProcedure() {
+   override val loggerTimerLabel = "timer-relaunch"
+ 
+@@ -71,10 +72,19 @@ class RelaunchProcedure(
+     callback.onSuccess()
+ 
+     procedureScope.launch {
+-      withContext(Dispatchers.Main) {
++      val reloadTask = withContext(Dispatchers.Main) {
+         reloadScreenManager?.show(weakActivity?.get())
+         reactHost.restart(weakActivity?.get(), "Restart from RelaunchProcedure")
+       }
++      if (recreateActivityAfterRestart) {
++        // React Native destroys the host after a fatal error. The destroy stops the surface of the
++        // activity and forgets it, and the reload starts only the surfaces that the host still has.
++        // So the activity must create its surface again, after the new instance exists.
++        withContext(Dispatchers.IO) { reloadTask.waitForCompletion() }
++        withContext(Dispatchers.Main) {
++          weakActivity?.get()?.takeUnless { it.isFinishing || it.isDestroyed }?.recreate()
++        }
++      }
+     }
+ 
+     if (shouldRunReaper) {
+diff --git a/packages/expo-updates/android/src/main/java/expo/modules/updates/procedures/RestartReactAppExtensions.kt b/packages/expo-updates/android/src/main/java/expo/modules/updates/procedures/RestartReactAppExtensions.kt
+index 65c73ac7d75704..875220cb635f8f 100644
+--- a/packages/expo-updates/android/src/main/java/expo/modules/updates/procedures/RestartReactAppExtensions.kt
++++ b/packages/expo-updates/android/src/main/java/expo/modules/updates/procedures/RestartReactAppExtensions.kt
+@@ -5,6 +5,7 @@ import android.content.Context
+ import com.facebook.react.ReactApplication
+ import com.facebook.react.ReactHost
+ import com.facebook.react.common.LifecycleState
++import com.facebook.react.interfaces.TaskInterface
+ import expo.modules.updates.UpdatesController
+ 
+ /**
+@@ -24,10 +25,11 @@ internal fun resolveReactHostForRestart(context: Context): ReactHost? =
+  *
+  * @param activity For bridgeless mode if the ReactHost is destroyed, we need an Activity to resume it.
+  * @param reason The restart reason. Only used on bridgeless mode.
++ * @return The task of the reload.
+  */
+-internal fun ReactHost.restart(activity: Activity?, reason: String) {
++internal fun ReactHost.restart(activity: Activity?, reason: String): TaskInterface<Void> {
+   if (lifecycleState != LifecycleState.RESUMED && activity != null) {
+     onHostResume(activity)
+   }
+-  reload(reason)
++  return reload(reason)
+ }
