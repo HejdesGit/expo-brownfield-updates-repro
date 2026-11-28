@@ -1,5 +1,5 @@
 <!--
-DRAFT, not posted. Target: comment on the issue https://github.com/expo/expo/issues/53933
+Posted on 28 November 2026 as https://github.com/expo/expo/issues/53933#issuecomment-7236603121
 No @-mentions.
 -->
 

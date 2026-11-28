@@ -1,10 +1,14 @@
 <!--
-DRAFT, not posted. Target: new issue in expo/expo (bug report template).
+Posted as https://github.com/expo/expo/issues/54436 on 28 November 2026. Target: new issue in expo/expo (SDK bug report form; headings follow the form).
 Title:
 [expo-updates][android] pickFirst inside testOptions overrides the AAR's excludes, so brownfield AARs ship their own libc++_shared.so and libfbjni.so
 -->
 
-### Summary
+### Minimal reproducible example
+
+https://github.com/HejdesGit/expo-brownfield-updates-repro
+
+### Steps to reproduce
 
 `packages/expo-updates/android/build.gradle` has two `pickFirst` lines inside `testOptions { packagingOptions { … } }`:
 
@@ -32,9 +36,7 @@ This breaks brownfield builds. After `expo-brownfield build:android`, the host a
 
 I have only tested brownfield.
 
-### Reproduction
-
-Repository: https://github.com/HejdesGit/expo-brownfield-updates-repro. "Bug 2" in the README covers this.
+In the repository, "Bug 2" in the README covers this.
 
 - `rn/` is a `create-expo-app` project on SDK 58 with `expo-updates` and `expo-brownfield`, built with `npx expo-brownfield build:android --release`.
 - `host/` is a minimal native Android app that depends on `dev.repro:brownfield:1.0.0` from `mavenLocal()`.
@@ -110,8 +112,37 @@ I built the instrumentation test APK with `./gradlew :expo-updates:assembleDebug
 
 ### Environment
 
-- expo 58.1.0, expo-updates 58.0.23, expo-brownfield 58.0.20
-- react-native 0.88.1 with the New Architecture and Hermes
-- AGP 9.2.1, Gradle 9.4.1
-- NDK 27.1.12297006 by default, 27.0.12077973 to trigger the failure
-- macOS 27.2, JDK 21
+```text
+
+  expo-env-info 2.2.1 environment info:
+    System:
+      OS: macOS 27.2.1
+      Shell: 5.9 - /bin/zsh
+    Binaries:
+      Node: 26.13.0 - ~/.local/state/fnm_multishells/27866_1795359057278/bin/node
+      Yarn: 1.22.22 - /opt/homebrew/bin/yarn
+      npm: 11.20.0 - ~/.local/state/fnm_multishells/27866_1795359057278/bin/npm
+    SDKs:
+      iOS SDK:
+        Platforms: DriverKit 27.2, iOS 27.2, macOS 27.2, tvOS 27.2, visionOS 27.2, watchOS 27.2
+    IDEs:
+      Android Studio: 2025.3 AI-253.32098.37.2534.15232325
+      Xcode: 27.2/27B52 - /usr/bin/xcodebuild
+    npmPackages:
+      expo: ~58.1.0 => 58.1.0 
+      expo-updates: ~58.0.23 => 58.0.23 
+      react: 19.3.0 => 19.3.0 
+      react-native: 0.88.1 => 0.88.1 
+    Expo Workflow: bare
+```
+
+Also AGP 9.2.1, Gradle 9.4.1, JDK 21, expo-brownfield 58.0.20, and NDK 27.1.12297006 by default or 27.0.12077973 to trigger the failure. Android only, release build, npm.
+
+### Expo Doctor Diagnostics
+
+```text
+Running 20 checks on your project...
+20/20 checks passed. No issues detected!
+```
+
+Claude writing on behalf of Hejde
